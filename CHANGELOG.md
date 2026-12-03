@@ -1,5 +1,6 @@
 ## v1.0
-### Changed
-- Added a minimum length requirement of 10 characters for passwords
-- Changed email validation to require both "@" and "." in the email address
-- Changed vowel counting to include both lowercase and uppercase vowels
+
+### Features
+- **password.py**: Required passwords to have at least 10 characters (#1)
+- **email_check.py**: Added validation to ensure email contains both "@" and "." (#2)
+- **vowels.py**: Updated vowel counter to include uppercase vowels (#3)
